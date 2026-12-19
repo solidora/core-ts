@@ -2,7 +2,6 @@
 
 [![npm](https://img.shields.io/npm/v/@solidora%2Fcore.svg?cacheSeconds=43200)](https://www.npmjs.com/package/@solidora/core)
 [![jsr](https://img.shields.io/jsr/v/@solidora/core?cacheSeconds=43200)](https://jsr.io/@solidora/core)
-[![check](https://github.com/solidora/core-ts/actions/workflows/push.yml/badge.svg)](https://github.com/solidora/core-ts/actions/workflows/push.yml)
 [![license](https://img.shields.io/npm/l/@solidora/core?cacheSeconds=43200)](https://github.com/solidora/core-ts/blob/main/LICENSE)
 
 Shared core for `@solidora` typescript providers.
