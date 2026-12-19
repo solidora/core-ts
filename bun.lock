@@ -16,7 +16,7 @@
     },
     "packages/core": {
       "name": "@solidora/core",
-      "version": "0.1.0",
+      "version": "0.1.1",
     },
     "packages/test-e2e": {
       "name": "@solidora/core-test-e2e",
