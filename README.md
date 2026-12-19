@@ -11,7 +11,7 @@
   </a>
 </p>
 
-What the `@solidora` providers share, so they behave the same way: declared sequences of values and the readers that hand them out, with the same `whenExhausted` options and error texts everywhere.
+Shared core for `@solidora` typescript providers.
 
 **`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES!**
 
