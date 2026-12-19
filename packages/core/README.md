@@ -4,10 +4,6 @@
 [![jsr](https://img.shields.io/jsr/v/@solidora/core?cacheSeconds=43200)](https://jsr.io/@solidora/core)
 [![license](https://img.shields.io/npm/l/@solidora/core?cacheSeconds=43200)](https://github.com/solidora/core-ts/blob/main/LICENSE)
 
-Shared core for `@solidora` typescript providers.
-
-**`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES; use it with caution!**
-
 <p align="center">
   <a href="https://solidora.github.io">
     <picture>
@@ -16,6 +12,10 @@ Shared core for `@solidora` typescript providers.
     </picture>
   </a>
 </p>
+
+Shared core for `@solidora` typescript providers.
+
+**`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES; use it with caution!**
 
 ## Install
 
