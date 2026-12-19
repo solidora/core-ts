@@ -1,4 +1,4 @@
-# @solidora
+# @solidora/core
 
 ## Solid core. Own state. Better tests.
 
@@ -11,6 +11,12 @@
   </a>
 </p>
 
+What the `@solidora` providers share, so they behave the same way: declared sequences of values and the readers that hand them out, with the same `whenExhausted` options and error texts everywhere.
+
+**`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES!**
+
+See [packages/core](./packages/core) for the API and details.
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](https://github.com/solidora/core-ts/blob/main/LICENSE)
