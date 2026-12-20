@@ -17,16 +17,6 @@ Shared core for `@solidora` typescript providers.
 
 **`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES; use it with caution!**
 
-## Install
-
-```bash
-npm install @solidora/core
-```
-
-```bash
-deno add jsr:@solidora/core
-```
-
 ## Compatibility
 
 [See compatibility](https://solidora.github.io/typescript/#compatibility)
