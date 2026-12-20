@@ -17,6 +17,10 @@ Shared core for `@solidora` typescript providers.
 
 See [packages/core](./packages/core) for the API and details.
 
+## Compatibility
+
+[See compatibility](https://solidora.github.io/typescript/#compatibility)
+
 ## License
 
 [MIT](https://github.com/solidora/core-ts/blob/main/LICENSE)
