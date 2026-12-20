@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/solidora/core-ts/compare/core-v0.1.1...core-v0.1.2) (2026-12-20)
+
+
+### Features
+
+* **core:** add the secure random source mark, its guard and an internal marking function ([#11](https://github.com/solidora/core-ts/issues/11)) ([c75cfde](https://github.com/solidora/core-ts/commit/c75cfdefe8110ad9b536980ea73af856abe409bc))
+
 ## [0.1.1](https://github.com/solidora/core-ts/compare/core-v0.1.0...core-v0.1.1) (2026-12-19)
 
 
