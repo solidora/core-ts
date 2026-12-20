@@ -4,7 +4,7 @@ export default defineConfig({
   pack: {
     exports: true,
     clean: true,
-    entry: ["src/index.ts"],
+    entry: ["src/index.ts", "src/internal.ts"],
     format: ["esm", "cjs"],
   },
   lint: {
