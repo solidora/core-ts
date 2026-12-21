@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/solidora/core-ts/compare/core-v0.1.2...core-v0.1.3) (2026-12-21)
+
+
+### Features
+
+* **core:** add IRandomByteGenerator, the byte source any provider can be driven by ([#13](https://github.com/solidora/core-ts/issues/13)) ([873ad36](https://github.com/solidora/core-ts/commit/873ad365b134d28c92c0579e48a5aa5c6b54bf2a))
+
 ## [0.1.2](https://github.com/solidora/core-ts/compare/core-v0.1.1...core-v0.1.2) (2026-12-20)
 
 
