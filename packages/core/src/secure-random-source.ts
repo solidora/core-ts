@@ -1,8 +1,4 @@
-/** Draws random bytes from a cryptographically secure source. */
-export interface ISecureRandomByteGenerator {
-  /** Returns `length` bytes drawn from a cryptographically secure source. */
-  generateBytes(options: { length: number }): Uint8Array;
-}
+import type { ISecureRandomByteGenerator } from "./random-byte-generator.ts";
 
 /** The key of the mark that a native secure random source carries. */
 const MARK = "solidora.secureSource";
