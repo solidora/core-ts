@@ -27,6 +27,7 @@ vp install
 | `vp run build`           | Build every package                                                               |
 | `vp check`               | Format, lint, and type-check                                                      |
 | `vp run verify-packages` | Pack every publishable package and check the tarball (needs a build first)        |
+| `vp test bench --run`    | Run the benchmarks (`packages/*/bench/*.bench.ts`)                                |
 | `vp run fallow`          | Analyze code quality from the coverage report                                     |
 | `vp run ready`           | The full local gate: build, check, verify, e2e, TypeScript floor, tests, mutation |
 
@@ -36,6 +37,12 @@ Before pushing, run `vp run ready`. Commit scopes are the package folder names, 
 `feat(core): ...`.
 
 `@solidora/core` has zero runtime dependencies; don't add one without a strong reason.
+
+## Benchmarks
+
+The benchmarks use Vitest's `bench` fixture and import the package sources, so they need no
+build. CI runs them under [CodSpeed](https://app.codspeed.io/solidora/core-ts) CPU simulation
+(`.github/workflows/codspeed.yml`), and each pull request gets a report against `main`.
 
 ## Shared behavior
 

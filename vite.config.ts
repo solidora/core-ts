@@ -1,6 +1,9 @@
+import codspeedPlugin from "@codspeed/vitest-plugin";
 import { defineConfig } from "vite-plus";
 
 export default defineConfig({
+  // Active only when the CodSpeed runner drives `vp test bench`; a plain run is untouched.
+  plugins: [codspeedPlugin()],
   staged: {
     "*": "vp check --fix",
   },

@@ -1,5 +1,7 @@
 # @solidora/core
 
+[![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/solidora/core-ts?utm_source=badge)
+
 ## Solid core. Own state. Better tests.
 
 <p align="center">
