@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/solidora/core-ts/compare/core-v0.1.3...core-v0.2.0) (2026-12-22)
+
+
+### ⚠ BREAKING CHANGES
+
+* **core:** remove the secure random source mark ([#15](https://github.com/solidora/core-ts/issues/15))
+
+### Features
+
+* **core:** remove the secure random source mark ([#15](https://github.com/solidora/core-ts/issues/15)) ([fcff72d](https://github.com/solidora/core-ts/commit/fcff72def04d98a4184b883aca050b85f8112332))
+
 ## [0.1.3](https://github.com/solidora/core-ts/compare/core-v0.1.2...core-v0.1.3) (2026-12-21)
 
 
