@@ -12,7 +12,7 @@
 
 Shared core for `@solidora` typescript providers.
 
-**`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES; use it with caution!**
+**`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES!**
 
 ## Learn more
 
