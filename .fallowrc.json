@@ -1,6 +1,10 @@
 {
   "$schema": "./node_modules/fallow/schema.json",
+  "mutation": {
+    "cacheKey": "code"
+  },
   "health": {
+    "coverage": "coverage/coverage-final.json",
     "maxCrap": 6,
     "thresholdOverrides": [
       {
