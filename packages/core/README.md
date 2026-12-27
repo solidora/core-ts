@@ -8,9 +8,18 @@
   <a href="https://solidora.github.io"><img alt="Solidora" src="https://solidora.github.io/solidora-mark.svg" height="128"></a>
 </p>
 
+## Solid core. Own state. Better tests.
+
 Shared core for `@solidora` typescript providers.
 
 **`@solidora/core` is still in a PRE-MAJOR version and subject to BREAKING CHANGES; use it with caution!**
+
+## Learn more
+
+- [API](https://solidora.github.io/typescript/core/api/) - Browse the library API
+- [CONTRIBUTING.md](https://github.com/solidora/.github/blob/main/CONTRIBUTING.md) - reporting bugs/features, workflow, releases (shared by every solidora repository).
+- [DEVELOPMENT.md](https://github.com/solidora/core-ts/blob/main/DEVELOPMENT.md) - development setup and commands for this repository.
+- [CHANGELOG.md](https://github.com/solidora/core-ts/blob/main/packages/core/CHANGELOG.md) - changes log.
 
 ## Compatibility
 
